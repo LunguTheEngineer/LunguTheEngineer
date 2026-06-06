@@ -22,7 +22,7 @@ I bridge the gap between complex software systems and human understanding. With 
 *   **Languages & Markup:** Markdown, AsciiDoc, XML (OxygenXML), YAML, Python (Basics)
 *   **Documentation Ecosystem:** Docs-as-Code, UI Copywriting, API Documentation
 *   **CI/CD & Version Control:** Git, GitHub, GitLab, Red Hat Linux CLI
-*   **Methodologies:** Agile (Scrum, Kanban), SAFe® 6
+*   **Agile Methodologies:** Scrum (PSM II) & SAFe® 6
 
 ### 🏆 Certifications & Continuous Learning
 
