@@ -8,8 +8,8 @@ I bridge the gap between complex software systems and human understanding. With 
 
 *   **Oracle NetSuite** — *Senior Technical Writer* (Currently developing comprehensive user guides, in-app tooltips, and exploring AI-assisted documentation workflows).
 *   **AT&T** — *Technical Writer* (Maintained developer wiki pages and ServiceNow CMDB compliance).
-*   **Red Hat** — *Technical Writer Intern* (Authored release notes and documentation for OpenShift GitOps and Ceph Storage).
-
+*   **Red Hat** — *Technical Writer Intern* (Authored release notes and documentation for OpenShift GitOps and Ceph Storage).\
+For more information refer to my [portfolio](https://gist.github.com/LunguTheEngineer/d7490f48418e5ff6dac786b2173a9859).
 <!-- 
 ### 🚀 Engineering Labs & Projects
 
@@ -28,7 +28,7 @@ I bridge the gap between complex software systems and human understanding. With 
 
 *   Google AI Professional Certificate
 *   Oracle Cloud Infrastructure & NetSuite Certified AI Foundations Associate
-*   Professional Scrum Master™ II (PSM II) & Certified SAFe® 6 Practitioner
+*   Professional Scrum Master™ II (PSM II), Professional Scrum Product Owner™ I (PSPO I) & Certified SAFe® 6 Practitioner
 *   *Recent Studies:* AI Agents in DevOps & OpenAI Codex CLI (O'Reilly)
 
 ### 📬 Let's Connect
